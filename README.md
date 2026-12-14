@@ -1,4 +1,4 @@
-# 📊 SupportIQ – Customer Complaint Classification Using Machine Learning
+# Customer Complaint Classification Using Machine Learning
 
 An NLP-powered machine learning project that automatically classifies consumer financial complaints into different product categories using Natural Language Processing (NLP) and Machine Learning techniques.
 
